@@ -38,3 +38,8 @@ Thank you again for your understanding.
 ### 3. Next Steps
 * Contact the 3 new leads provided by my acquaintance as soon as possible.
 * Continue sending follow-ups and expanding my network.
+
+
+## 4. Supervisor Feedback
+
+The lack of real opportunity with companies is starting to become a problem, now that it is already November and the Christmas break is just around the corner. This is a challenging period far all of students. Could you update the list of companies you have contacted, so that we could on our side focus on some targets.
